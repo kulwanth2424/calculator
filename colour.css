@@ -1,0 +1,104 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #240008, #792439, #800020);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HEADING */
+h1 {
+    color: #ffb3c1;
+    font-size: 34px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px #c2a1a8;
+}
+
+/* CALCULATOR BODY */
+.calculator {
+    width: 320px;
+    padding: 25px;
+    background: linear-gradient(145deg, #3b0010, #650019);
+    border-radius: 22px;
+    border: 1px solid #a3163d;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6),
+                0 0 20px rgba(255, 23, 68, 0.2);
+}
+
+/* DISPLAY */
+#display {
+    width: 100%;
+    height: 70px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #a3163d;
+    border-radius: 12px;
+    background: #240008;
+    color: #ffffff;
+    font-size: 28px;
+    text-align: right;
+    outline: none;
+}
+
+/* BUTTON GRID */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+}
+
+/* ALL BUTTONS */
+button {
+    height: 58px;
+    border: 1px solid #a3163d;
+    border-radius: 12px;
+    background: #79001f;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* HOVER EFFECT */
+button:hover {
+    background: #011c4b;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(21, 2, 142, 0.5);
+}
+
+/* OPERATOR BUTTONS */
+button:nth-child(4n) {
+    background: #011c4b;
+    color: #ffffff;
+}
+
+/* AC AND DEL */
+button:nth-child(1),
+button:nth-child(2) {
+    background: #a00028;
+    color: #ffffff;
+}
+
+/* EQUAL BUTTON */
+button:nth-child(19) {
+    background: #ed174c;
+    color: white;
+    grid-column: span 2;
+}
+
+/* BUTTON PRESS EFFECT */
+button:active {
+    transform: scale(0.95);
+}
